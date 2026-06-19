@@ -1,0 +1,7 @@
+.gradle/
+build/
+out/
+*.log
+*.tmp
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
